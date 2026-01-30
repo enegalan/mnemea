@@ -1,0 +1,15 @@
+{
+  "name": "mnemea-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "cd apps/api && npm install && npm run dev",
+    "dev:web": "cd apps/desktop && npm run dev",
+    "dev:desktop": "cd apps/desktop && npx tauri dev",
+    "build:desktop": "cd apps/desktop && npx tauri build --ci false"
+  }
+}
